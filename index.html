@@ -100,15 +100,15 @@
 
       <div class="item">
         <div class="head"><b>IT department — PoliNetwork</b> <span class="sub">Mar 2026 – present</span></div>
-        <p class="sub">Student network of Politecnico di Milano, part-time</p>
+        <p class="sub">Student network of Politecnico di Milano, part-time volunteer</p>
         <ul class="sub">
           <li>GitOps on K3s with Flux, Azure via Terraform, Cloudflare Tunnel — <a href="https://github.com/PoliNetworkOrg/polinetwork-cd">polinetwork-cd</a></li>
         </ul>
       </div>
 
       <div class="item">
-        <div class="head"><b>DevOps intern contract — EssilorLuxottica S.A.</b> <span class="sub">Feb 2025 – Feb 2026</span></div>
-        <p class="sub">Employed by 3kNet SRL and assigned to Luxottica’s enterprise medical/health applications: production environments and CI/CD</p>
+        <div class="head"><b>DevOps (contract) — EssilorLuxottica S.A.</b> <span class="sub">Feb 2025 – Jan 2026</span></div>
+        <p class="sub">Contracted by 3kNet SRL and assigned to Luxottica’s enterprise medical/health applications: production environments and CI/CD</p>
         <ul class="sub">
           <li>Managed 30+ RHEL VMs</li>
           <li>Java: JDBC, APIs, exception handling</li>
@@ -129,6 +129,15 @@
       <h2>Projects</h2>
 
       <div class="item">
+        <div class="head"><b>Web apps for small businesses</b> <span class="sub">in development</span></div>
+        <ul class="sub">
+          <li>CRM, vehicle and staff deadlines, shipment records replacing an Access database</li>
+          <li>Django, PostgreSQL, Docker; single sign-on with Authentik, published through Cloudflare Access</li>
+          <li>Each company on its own encrypted VM, backed up every 4 hours</li>
+        </ul>
+      </div>
+
+      <div class="item">
         <div class="head"><b>homelab-ansible-ops</b> <span class="sub"><a href="https://github.com/Leox1024/homelab-ansible-ops">github</a> · 100+ stars</span></div>
         <ul class="sub">
           <li>Ansible playbooks run from Semaphore: updates, hardening, Docker, Proxmox VE, Checkmk checks</li>
@@ -139,11 +148,11 @@
       <div class="item">
         <div class="head"><b>Homelab</b> <span class="sub"><a href="https://docs.leox.me">docs</a> · <a href="https://status.leox.me">status</a></span></div>
         <ul class="sub">
-          <li>Proxmox VE 2-node cluster, Proxmox Backup Server</li>
-          <li>OPNsense with multi-WAN, Suricata IDS/IPS, DMZ; Brocade L3 switch, LACP, VLANs</li>
+          <li>3-node Proxmox VE cluster: high availability and 5-minute ZFS replication for critical VMs</li>
+          <li>Proxmox Backup Server, TrueNAS, Nextcloud, Docker</li>
+          <li>OPNsense with dual-WAN failover, VLANs and DMZ; Brocade switch, LACP</li>
           <li>LUKS2 VMs unlocked at boot by Clevis + Tang</li>
-          <li>Docker, Kubernetes (MetalLB, Longhorn); Checkmk, Prometheus, Grafana</li>
-          <li>Docs: interactive map of network, power, servers and storage, with failure simulations</li>
+          <li>Monitored by Checkmk inside and Gatus outside; no inbound ports open at home</li>
         </ul>
       </div>
     </section>
@@ -180,7 +189,7 @@
     </section>
 
     <footer>
-      Updated Nov 2026 · <a href="https://github.com/Leox1024/leox-site">source</a>
+      Updated Dec 2026 · <a href="https://github.com/Leox1024/leox-site">source</a>
     </footer>
 
   </main>
